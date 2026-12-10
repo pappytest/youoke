@@ -1,6 +1,6 @@
 {
-  "versionCode": 10,
-  "versionName": "1.8",
-  "apkUrl": "https://github.com/pappytest/youoke/releases/download/1.8/YouOke.1.8.apk",
-  "notes": "Update for google and android tv only"
+  "versionCode": 11,
+  "versionName": "1.9",
+  "apkUrl": "https://github.com/pappytest/youoke/releases/download/1.9/YouOke.1.9.apk",
+  "notes": "Update for google and android tv only, added playlist, donwnloads and more"
 }  
